@@ -1,0 +1,192 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f5f7fa;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 50px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    height:400px;
+
+    background:linear-gradient(
+        rgba(0,0,0,.4),
+        rgba(0,0,0,.4)
+    ),
+    url("https://images.unsplash.com/photo-1586500036706-41963de24d8f");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.destinations{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+
+    padding:40px;
+}
+
+.card{
+    width:250px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0 2px 12px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+#chat-button{
+    position:fixed;
+
+    bottom:25px;
+    right:25px;
+
+    width:65px;
+    height:65px;
+
+    background:#0ea5e9;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    font-size:28px;
+    color:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+#chat-container{
+    position:fixed;
+
+    right:25px;
+    bottom:100px;
+
+    width:380px;
+    height:550px;
+
+    background:white;
+
+    display:none;
+    flex-direction:column;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 25px rgba(0,0,0,.2);
+}
+
+#chat-header{
+    background:#0ea5e9;
+    color:white;
+    padding:15px;
+    font-weight:bold;
+}
+
+#chat-messages{
+    flex:1;
+    overflow-y:auto;
+    padding:10px;
+    background:#f8fafc;
+}
+
+.user-msg{
+    background:#0ea5e9;
+    color:white;
+
+    padding:10px;
+    margin:5px;
+
+    border-radius:10px;
+    text-align:right;
+}
+
+.bot-msg{
+    background:#e2e8f0;
+
+    padding:10px;
+    margin:5px;
+
+    border-radius:10px;
+}
+
+#chat-input{
+    display:flex;
+    padding:10px;
+    border-top:1px solid #ddd;
+}
+
+#chat-input input{
+    flex:1;
+    padding:10px;
+}
+
+#chat-input button{
+    margin-left:5px;
+    padding:10px 15px;
+
+    border:none;
+
+    background:#0ea5e9;
+    color:white;
+
+    cursor:pointer;
+}

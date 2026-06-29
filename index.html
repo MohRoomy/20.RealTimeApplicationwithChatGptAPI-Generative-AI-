@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sri Lanka Tourism AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        ROSH Sri Lanka Tourism AI
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Destinations</a>
+        <a href="#">Packages</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Discover Sri Lanka With ROSH</h1>
+
+    <p>
+        Personalized travel planning, itineraries,
+        hotels, transport and travel assistance.
+    </p>
+
+</section>
+
+<section class="destinations">
+
+    <div class="card">
+        <h3>Sigiriya</h3>
+        <p>Ancient rock fortress and UNESCO heritage site.</p>
+    </div>
+
+    <div class="card">
+        <h3>Ella</h3>
+        <p>Mountains, tea estates and Nine Arch Bridge.</p>
+    </div>
+
+    <div class="card">
+        <h3>Kandy</h3>
+        <p>Temple of the Tooth and cultural capital.</p>
+    </div>
+
+    <div class="card">
+        <h3>Galle</h3>
+        <p>Dutch Fort and southern beaches.</p>
+    </div>
+
+    <div class="card">
+        <h3>Mirissa</h3>
+        <p>Whale watching and beautiful beaches.</p>
+    </div>
+
+</section>
+
+<!-- CHAT BUTTON -->
+
+<div id="chat-button" onclick="toggleChat()">
+    💬
+</div>
+
+<!-- CHAT BOX -->
+
+<div id="chat-container">
+
+    <div id="chat-header">
+        Sri Lanka Tourism Assistant
+    </div>
+
+    <div id="chat-messages">
+
+        <div class="bot-msg">
+            Click Send to start chatting.
+        </div>
+
+    </div>
+
+    <div id="chat-input">
+
+        <input
+            type="text"
+            id="message"
+            placeholder="Type your message..."
+			onkeydown="if(event.key==='Enter') sendMessage()"
+        >
+
+        <button onclick="sendMessage()" id="send-btn">
+			➤
+		</button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='widget.js') }}"></script>
+
+</body>
+</html>
